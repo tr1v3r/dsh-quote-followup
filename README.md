@@ -38,7 +38,7 @@ Chips are text-only by design. They carry the excerpt, a display-only role hint,
 
 ## Install
 
-DSH compatibility is declared in top-level `engines.dsh`: `>=0.1.2-rc.1 <0.2.2-0 || 0.2.2-rc.1`. The `0.2.2-rc.1` Web runtime is supported; later releases require separate validation.
+DSH compatibility is declared in top-level `engines.dsh`: `>=0.1.2-rc.1 <0.2.3-0`. Every `0.2.2` release candidate is supported (`0.2.2-rc.5` verified on the live Web runtime); `0.2.3` and later require separate validation.
 
 ```bash
 dsh plugin --profile web add dsh-quote-followup
