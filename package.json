@@ -1,6 +1,6 @@
 {
   "name": "dsh-quote-followup",
-  "version": "0.2.11",
+  "version": "0.2.12",
   "description": "Quote selected Web conversation text into the DeepSeek Harness composer for targeted follow-up turns.",
   "keywords": [
     "dsh",
@@ -43,7 +43,7 @@
   "license": "MIT",
   "engines": {
     "node": "^22.19.0 || >=24.0.0",
-    "dsh": ">=0.1.2-rc.1 <0.2.2-0 || 0.2.2-rc.1"
+    "dsh": ">=0.1.2-rc.1 <0.2.3-0"
   },
   "dsh": {
     "bundle": {
